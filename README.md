@@ -1,5 +1,7 @@
 # Domain Search King — MCP Server for Available Domain Name Search
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-johnsmalls22-rgb-domain-search-king-mcp-c7ef0aed/badge.svg)](https://www.tensorblock.co/mcp/servers/github-johnsmalls22-rgb-domain-search-king-mcp-c7ef0aed)
+
 [![johnsmalls22-rgb/domain-search-king-mcp MCP server](https://glama.ai/mcp/servers/johnsmalls22-rgb/domain-search-king-mcp/badges/score.svg)](https://glama.ai/mcp/servers/johnsmalls22-rgb/domain-search-king-mcp)
 
 **Find domain names that are actually available to register — verified live against the Verisign RDAP registry, not AI guesses.**
